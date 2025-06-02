@@ -21,6 +21,7 @@ system. This project demonstrates the effectiveness of combining text analysis w
 learning techniques to build an intelligent and automated email spam detection system. 
 
 Introduction: 
+
 Email is an essential and widely used mode of communication in both personal and 
 professional settings. However, the increasing volume of spam emails poses a significant 
 challenge to users and service providers alike. Spam messages often include unwanted 
@@ -61,14 +62,7 @@ Words model through CountVectorizer.
 4. To  train  a  classification  model  using  an  appropriate  algorithm. 
 Utilize the Multinomial Naive Bayes classifier, a proven algorithm for text-based 
 problems, to learn the patterns of spam messages. 
-5. To   
-evaluate   
-the   
-performance   
-of   
-the   
-spam   
-classifier. 
+5. To evaluate the performance of the spam classifier. 
 Measure the accuracy, precision, recall, and F1-score of the model using a test dataset 
 and visualize results with confusion matrices and word clouds. 
 6. To 
